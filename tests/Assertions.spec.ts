@@ -20,5 +20,5 @@ test('Assertions', async({page}) =>
    await expect(attributevalue).toHaveAttribute("placeholder","Username");
    await expect(attributevalue).toHaveClass("input_error form_input")
    await expect(page.locator("#user-name")).toHaveAttribute("placeholder","Username");
-
+console.log("Assertions test completed successfully");
 })
