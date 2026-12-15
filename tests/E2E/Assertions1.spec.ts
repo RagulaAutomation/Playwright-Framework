@@ -28,5 +28,5 @@ await expect.soft(page.locator("#hobbies")).toBeChecked();
 test('Locators E2E Updated', async({page}) =>
 {
 await page.goto("https://www.tutorialspoint.com/selenium/practice/selenium_automation_practice.php/Engineer-BHello");
-console.log("Test case executed successfully test B");
+console.log("Test case executed successfully");
 });
