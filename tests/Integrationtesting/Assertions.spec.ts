@@ -22,3 +22,9 @@ test('Assertions', async({page}) =>
    await expect(page.locator("#user-name")).toHaveAttribute("placeholder","Username");
 
 })
+
+test('Assertions E2E UpdatedS', async({page}) =>
+{
+   await page.goto("https://www.saucedemo.com/"); 
+   await expect(page).toHaveTitle("Swag Labs")
+});
